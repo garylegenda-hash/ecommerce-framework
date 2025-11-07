@@ -1,0 +1,101 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\sergi\\OneDrive\\Desktop\\Framework\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\sergi\\OneDrive\\Desktop\\Framework\\wwwroot\\images\\.gitkeep",
+      "PackagePath": "staticwebassets\\images\\.gitkeep"
+    },
+    {
+      "Id": "C:\\Users\\sergi\\OneDrive\\Desktop\\Framework\\wwwroot\\images\\productos\\README.md",
+      "PackagePath": "staticwebassets\\images\\productos\\README.md"
+    },
+    {
+      "Id": "C:\\Users\\sergi\\OneDrive\\Desktop\\Framework\\wwwroot\\images\\productos\\cuadernos.png",
+      "PackagePath": "staticwebassets\\images\\productos\\cuadernos.png"
+    },
+    {
+      "Id": "C:\\Users\\sergi\\OneDrive\\Desktop\\Framework\\wwwroot\\images\\productos\\organizador.png",
+      "PackagePath": "staticwebassets\\images\\productos\\organizador.png"
+    },
+    {
+      "Id": "C:\\Users\\sergi\\OneDrive\\Desktop\\Framework\\wwwroot\\images\\productos\\porta-lapices.png",
+      "PackagePath": "staticwebassets\\images\\productos\\porta-lapices.png"
+    },
+    {
+      "Id": "C:\\Users\\sergi\\OneDrive\\Desktop\\Framework\\wwwroot\\images\\productos\\taza-blanca.png",
+      "PackagePath": "staticwebassets\\images\\productos\\taza-blanca.png"
+    },
+    {
+      "Id": "C:\\Users\\sergi\\OneDrive\\Desktop\\Framework\\wwwroot\\images\\productos\\tee-burdeos.png",
+      "PackagePath": "staticwebassets\\images\\productos\\tee-burdeos.png"
+    },
+    {
+      "Id": "C:\\Users\\sergi\\OneDrive\\Desktop\\Framework\\wwwroot\\images\\productos\\tee-carbon.png",
+      "PackagePath": "staticwebassets\\images\\productos\\tee-carbon.png"
+    },
+    {
+      "Id": "C:\\Users\\sergi\\OneDrive\\Desktop\\Framework\\wwwroot\\images\\productos\\tee-gris.png",
+      "PackagePath": "staticwebassets\\images\\productos\\tee-gris.png"
+    },
+    {
+      "Id": "C:\\Users\\sergi\\OneDrive\\Desktop\\Framework\\wwwroot\\images\\productos\\tee-hueso.png",
+      "PackagePath": "staticwebassets\\images\\productos\\tee-hueso.png"
+    },
+    {
+      "Id": "C:\\Users\\sergi\\OneDrive\\Desktop\\Framework\\wwwroot\\images\\productos\\tee-indigo.png",
+      "PackagePath": "staticwebassets\\images\\productos\\tee-indigo.png"
+    },
+    {
+      "Id": "C:\\Users\\sergi\\OneDrive\\Desktop\\Framework\\wwwroot\\images\\productos\\tee-mujer-burdeos.png",
+      "PackagePath": "staticwebassets\\images\\productos\\tee-mujer-burdeos.png"
+    },
+    {
+      "Id": "C:\\Users\\sergi\\OneDrive\\Desktop\\Framework\\wwwroot\\images\\productos\\tee-mujer-hueso.png",
+      "PackagePath": "staticwebassets\\images\\productos\\tee-mujer-hueso.png"
+    },
+    {
+      "Id": "C:\\Users\\sergi\\OneDrive\\Desktop\\Framework\\wwwroot\\images\\productos\\tee-mujer-negro.png",
+      "PackagePath": "staticwebassets\\images\\productos\\tee-mujer-negro.png"
+    },
+    {
+      "Id": "C:\\Users\\sergi\\OneDrive\\Desktop\\Framework\\wwwroot\\images\\productos\\tee-mujer-verde.png",
+      "PackagePath": "staticwebassets\\images\\productos\\tee-mujer-verde.png"
+    },
+    {
+      "Id": "C:\\Users\\sergi\\OneDrive\\Desktop\\Framework\\wwwroot\\images\\productos\\tee-negro.png",
+      "PackagePath": "staticwebassets\\images\\productos\\tee-negro.png"
+    },
+    {
+      "Id": "C:\\Users\\sergi\\OneDrive\\Desktop\\Framework\\wwwroot\\images\\productos\\tee-oliva.png",
+      "PackagePath": "staticwebassets\\images\\productos\\tee-oliva.png"
+    },
+    {
+      "Id": "C:\\Users\\sergi\\OneDrive\\Desktop\\Framework\\wwwroot\\images\\productos\\tee-verde-bosque.png",
+      "PackagePath": "staticwebassets\\images\\productos\\tee-verde-bosque.png"
+    },
+    {
+      "Id": "C:\\Users\\sergi\\OneDrive\\Desktop\\Framework\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Framework.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.Framework.props",
+      "PackagePath": "build\\Framework.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.Framework.props",
+      "PackagePath": "buildMultiTargeting\\Framework.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.Framework.props",
+      "PackagePath": "buildTransitive\\Framework.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

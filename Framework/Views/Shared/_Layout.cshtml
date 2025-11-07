@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Comercio Electrónico</title>
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <a href="/">ECOMMERCE</a>
+            </div>
+            <nav class="main-nav">
+                <a href="#" class="nav-link">Hombres</a>
+                <a href="#" class="nav-link">Mujeres</a>
+                <a href="#" class="nav-link">Objetos</a>
+                <a href="#" class="nav-link">Blog</a>
+            </nav>
+            <div class="header-utils">
+                <a href="#" class="util-link">Iniciar Sesión</a>
+                <a href="#" class="util-link">Ayuda</a>
+                <a href="#" class="util-link">Contáctanos</a>
+                <a href="#" class="cart-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        @RenderBody()
+    </main>
+
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
+
